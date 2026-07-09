@@ -1,0 +1,245 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f8ff;
+  color: #333;
+}
+
+header {
+  background-color: #007acc;
+  color: white;
+  padding: 1em;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 1em;
+  text-decoration: none;
+}
+
+main {
+  padding: 2em;
+  text-align: center;
+}
+
+canvas {
+  border: 1px solid #000;
+  background-color: #fff;
+  margin: 20px auto;
+  display: block;
+}
+
+.controls {
+  margin: 20px;
+  padding: 15px;
+  background: #f8f8f8;
+  border-radius: 5px;
+}
+
+.controls label {
+  margin-right: 10px;
+}
+
+.controls input[type="range"] {
+  width: 200px;
+  margin-right: 10px;
+}
+
+.controls button {
+  padding: 5px 15px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.speed-control {
+  background: #e8e8e8;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 10px 0;
+}
+
+.energy-display {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.energy-bar {
+  width: 30%;
+  text-align: center;
+}
+
+.bar {
+  height: 200px;
+  width: 40px;
+  background: #f0f0f0;
+  margin: 0 auto;
+  position: relative;
+  border: 1px solid #000;
+}
+
+.fill {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  transition: height 0.1s;
+}
+
+#kinetic-fill {
+  background: #3498db;
+}
+
+#potential-fill {
+  background: #e74c3c;
+}
+
+#total-fill {
+  background: #2ecc71;
+}
+/* Quiz Page Styles */
+.quiz-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.question {
+  background: #f8f9fa;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.question label {
+  display: block;
+  margin: 8px 0;
+  padding: 8px;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.question label:hover {
+  background: #e3f2fd;
+}
+
+#submitQuiz {
+  background: #007acc;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+#submitQuiz:hover {
+  background: #0062a3;
+}
+
+#results {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.hidden {
+  display: none;
+}
+
+.correct {
+  color: #2ecc71;
+}
+
+.incorrect {
+  color: #e74c3c;
+}
+
+nav a.active {
+  background-color: rgba(255, 255, 255, 0.2);
+  font-weight: bold;
+}
+/* Add these styles to your existing CSS */
+.content-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.principle-card {
+  background: #e3f2fd;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+  border-left: 4px solid #007acc;
+}
+
+.main-principle {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.secondary-note {
+  color: #555;
+}
+
+.energy-cards {
+  display: flex;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.energy-card {
+  flex: 1;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.energy-icon {
+  font-size: 2em;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.styled-list {
+  list-style-type: none;
+  padding-left: 0;
+  line-height: 1.6;
+}
+
+.styled-list li {
+  padding: 8px 0;
+  position: relative;
+  padding-left: 25px;
+}
+
+.styled-list li::before {
+  content: "•";
+  color: #007acc;
+  font-weight: bold;
+  font-size: 1.2em;
+  position: absolute;
+  left: 0;
+}
+
+.energy-summary {
+  text-align: center;
+  background: #e8f5e9;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .energy-cards {
+    flex-direction: column;
+  }
+}

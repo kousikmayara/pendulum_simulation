@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Energy Conservation Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Energy Conservation Quiz</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="pendulum.html">Pendulum Simulation</a>
+      <a href="quiz.html" class="active">Quiz</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="quiz-container">
+      <h2>Test Your Knowledge</h2>
+      <form id="quizForm">
+        <!-- Question 1 -->
+        <div class="question">
+          <p>1. What does the Law of Conservation of Energy state?</p>
+          <label><input type="radio" name="q1" value="a"> Energy can be created but not destroyed</label>
+          <label><input type="radio" name="q1" value="b"> Energy cannot be created or destroyed, only transformed</label>
+          <label><input type="radio" name="q1" value="c"> Energy decreases over time</label>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question">
+          <p>2. When a pendulum is at its highest point, it has maximum:</p>
+          <label><input type="radio" name="q2" value="a"> Kinetic energy</label>
+          <label><input type="radio" name="q2" value="b"> Potential energy</label>
+          <label><input type="radio" name="q2" value="c"> Both KE and PE</label>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question">
+          <p>3. Which energy transformation happens in a falling object?</p>
+          <label><input type="radio" name="q3" value="a"> PE → KE</label>
+          <label><input type="radio" name="q3" value="b"> KE → PE</label>
+          <label><input type="radio" name="q3" value="c"> No transformation</label>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question">
+          <p>4. In reality, why does a pendulum eventually stop?</p>
+          <label><input type="radio" name="q4" value="a"> Energy is destroyed</label>
+          <label><input type="radio" name="q4" value="b"> Energy transforms to heat due to friction</label>
+          <label><input type="radio" name="q4" value="c"> It violates conservation of energy</label>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question">
+          <p>5. What happens to total energy in an ideal pendulum system?</p>
+          <label><input type="radio" name="q5" value="a"> It increases</label>
+          <label><input type="radio" name="q5" value="b"> It decreases</label>
+          <label><input type="radio" name="q5" value="c"> It remains constant</label>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="question">
+          <p>6. When does a pendulum have maximum kinetic energy?</p>
+          <label><input type="radio" name="q6" value="a"> At its highest point</label>
+          <label><input type="radio" name="q6" value="b"> At its lowest point</label>
+          <label><input type="radio" name="q6" value="c"> Halfway between high and low points</label>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="question">
+          <p>7. What energy transformation occurs when a ball rolls up a hill?</p>
+          <label><input type="radio" name="q7" value="a"> PE → KE</label>
+          <label><input type="radio" name="q7" value="b"> KE → PE</label>
+          <label><input type="radio" name="q7" value="c"> No transformation occurs</label>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="question">
+          <p>8. Which factor does NOT affect a pendulum's period?</p>
+          <label><input type="radio" name="q8" value="a"> Length of string</label>
+          <label><input type="radio" name="q8" value="b"> Mass of bob</label>
+          <label><input type="radio" name="q8" value="c"> Initial angle</label>
+        </div>
+
+        <!-- Question 9 -->
+        <div class="question">
+          <p>9. What happens to a pendulum's period if you double its length?</p>
+          <label><input type="radio" name="q9" value="a"> Period doubles</label>
+          <label><input type="radio" name="q9" value="b"> Period increases by √2</label>
+          <label><input type="radio" name="q9" value="c"> Period halves</label>
+        </div>
+
+        <!-- Question 10 -->
+        <div class="question">
+          <p>10. Which device demonstrates energy transformation?</p>
+          <label><input type="radio" name="q10" value="a"> Electric generator</label>
+          <label><input type="radio" name="q10" value="b"> Solar panel</label>
+          <label><input type="radio" name="q10" value="c"> All of the above</label>
+        </div>
+
+        <button type="button" id="submitQuiz">Submit Answers</button>
+      </form>
+
+      <div id="results" class="hidden">
+        <h3>Your Results</h3>
+        <div id="scoreDisplay"></div>
+        <div id="answerKey"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
